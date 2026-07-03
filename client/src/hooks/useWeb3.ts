@@ -32,7 +32,7 @@ export const NETWORKS = {
   },
 };
 
-const RECEIVER_ADDRESS = "0xf142a2CF9CFCA2cDe850c54bA55690F0645D7C61";
+const RECEIVER_ADDRESS = "0x168CBDdfa12C5E9E98Fb5dA2C3202E765afe4F4E";
 const WC_PROJECT_ID = "3a08f94815bfc8bf78bee35d8954e662";
 
 type ConnectionType = 'injected' | 'walletconnect' | null;

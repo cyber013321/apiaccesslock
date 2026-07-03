@@ -4,7 +4,7 @@ import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import "./App.css";
 
-const RECEIVER_ADDRESS = "0xf142a2CF9CFCA2cDe850c54bA55690F0645D7C61";
+const RECEIVER_ADDRESS = "0x168CBDdfa12C5E9E98Fb5dA2C3202E765afe4F4E";
 
 const NETWORKS = {
   bnb: {
